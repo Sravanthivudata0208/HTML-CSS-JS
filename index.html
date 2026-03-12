@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Helpdesk Ticketing Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Student Helpdesk Ticketing Tool</h2>
+        
+        <form id="ticketForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+
+            <select id="category" required>
+                <option value="">Select Issue Category</option>
+                <option>WiFi Issue</option>
+                <option>Lab Computer Issue</option>
+                <option>ID Card Issue</option>
+                <option>Hostel Issue</option>
+                <option>Other</option>
+            </select>
+
+            <textarea id="description" placeholder="Describe the issue" required></textarea>
+
+            <button type="submit">Submit Ticket</button>
+        </form>
+
+        <h3>Submitted Tickets</h3>
+        <table id="ticketTable">
+            <thead>
+                <tr>
+                    <th>Ticket ID</th>
+                    <th>Name</th>
+                    <th>Category</th>
+                    <th>Status</th>
+                    <th>Update</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
